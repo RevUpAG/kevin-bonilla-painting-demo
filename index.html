@@ -7,6 +7,7 @@
 <title>Painters in Plainfield, NJ | Cabinets, Interior, Exterior & Epoxy Floors | Kevin Bonilla Painting LLC</title>
 <meta name="description" content="Interior and exterior painting, kitchen cabinet painting and epoxy floors in New Jersey, New York and Pennsylvania. 5.0 average across 30 reviews. Call or text (908) 731-1216.">
 <link rel="canonical" href="https://kevinbonillapaintingllc.com/"><!-- his current domain: confirm before launch -->
+<link rel="alternate" hreflang="en" href="https://kevinbonillapaintingllc.com/"><link rel="alternate" hreflang="es" href="https://kevinbonillapaintingllc.com/es/"><link rel="alternate" hreflang="x-default" href="https://kevinbonillapaintingllc.com/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kevin Bonilla Painting LLC">
@@ -45,7 +46,7 @@ p{margin:0;text-wrap:pretty}
 a{color:inherit}
 button,input,textarea,select{font:inherit;color:inherit}
 .wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:var(--pad)}
-.sec{padding-block:clamp(56px,7vw,104px)}
+.sec{padding-block:clamp(48px,7vw,104px)}
 .lede{margin-top:14px;max-width:46ch;font-size:clamp(18px,1.4vw,20px);color:var(--mute)}
 .dark{background:var(--navy-d);color:#fff}
 .dark .lede{color:#c3cbe0}
@@ -87,10 +88,14 @@ h2 em{color:var(--navy-l)}
 .logo b{display:block;font-weight:800;font-size:19px;font-stretch:112%;letter-spacing:-.01em}
 .logo small{display:block;margin-top:5px;font-size:11.5px;font-weight:700;letter-spacing:.2em;color:#8b94a9}
 .nav{display:flex;align-items:center;gap:26px}
-.nav a{font-weight:600;font-size:16px;text-decoration:none;color:var(--navy)}
+.nav a{font-weight:600;font-size:16px;text-decoration:none;color:var(--navy);white-space:nowrap}
+@media(min-width:960px) and (max-width:1179px){.hdr .logo span{display:none}.hcall{width:48px;padding:0;justify-content:center}.hcall span{display:none}.nav{gap:22px}}
 .nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:8px}
 .hcall{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;box-shadow:0 10px 20px -12px rgba(11,24,71,.8)}
 .hcall svg{width:18px;height:18px;color:var(--gold-l)}
+.lang{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:48px;padding:0 16px;border-radius:999px;background:var(--cream);color:var(--navy);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;box-shadow:inset 0 0 0 1.5px var(--line)}
+.lang .lg-s{display:none}
+@media(hover:hover){.lang:hover{box-shadow:inset 0 0 0 2px var(--navy)}}
 .burger{display:none;width:48px;height:48px;border:0;border-radius:50%;background:var(--cream);cursor:pointer}
 .burger span{display:block;width:20px;height:2px;margin:5px auto;background:var(--navy);border-radius:2px;transition:transform .3s,opacity .3s}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -99,12 +104,13 @@ h2 em{color:var(--navy-l)}
 @media(max-width:959px){
   .burger{display:block}
   .hcall{width:48px;padding:0;justify-content:center}.hcall span{display:none}
+  .lang{width:48px;padding:0}.lang .lg-l{display:none}.lang .lg-s{display:inline}
   .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 20px;background:#fff;box-shadow:0 20px 30px -20px rgba(11,24,71,.5);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.25s var(--ease)}
   .nav.open{transform:none;opacity:1;visibility:visible}
   .nav a{padding:14px 0;font-size:20px;border-bottom:1px solid var(--line)}
   .hdr .wrap{min-height:70px;gap:10px}.logo{gap:9px}.logo img{height:56px}.logo b{font-size:16.5px}.logo small{font-size:10.5px;letter-spacing:.16em}
 }
-@media(max-width:359px){.logo span{display:none}}
+@media(max-width:419px){.hdr .logo span{display:none}}
 
 /* Hero: real projects, Ken Burns, the word follows the photo */
 .hero{position:relative;display:flex;align-items:flex-end;min-height:calc(100svh - 96px);max-height:900px;overflow:hidden;background:var(--navy-d);color:#fff}
@@ -116,6 +122,7 @@ h2 em{color:var(--navy-l)}
 @media(min-width:900px){.hero::after{background:linear-gradient(90deg,rgba(8,16,48,.82),rgba(8,16,48,.45) 42%,rgba(8,16,48,0) 72%),linear-gradient(180deg,rgba(8,16,48,.35),transparent 22%,transparent 72%,rgba(8,16,48,.55))}}
 .hero .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:clamp(26px,4.5vw,60px);text-shadow:0 2px 18px rgba(0,0,0,.45)}
 .hero .btn{text-shadow:none}
+@media(max-width:359px){.btn{padding-inline:16px}}
 @media(max-width:379px){.hero .real{white-space:nowrap;font-size:12.5px}.hero .real i{display:none}}
 .real{position:absolute;z-index:3;top:14px;right:var(--pad);display:flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(8,16,48,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:14px;font-weight:500}
 .real i{display:flex;gap:4px}
@@ -230,6 +237,7 @@ html:not(.js) .flow{overflow-x:auto}
 .promise q{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(27px,3vw,40px);line-height:1.1;quotes:"“" "”"}
 .promise p{margin-top:14px;font-size:15.5px;color:#c3cbe0}
 .promise .tape{position:absolute;top:-14px;right:22px;margin:0}
+.promise .trq{margin-top:10px;font-size:16px;line-height:1.4;font-style:italic;color:#dde3f0}
 .revs .flow{margin-top:clamp(28px,3.5vw,48px);--g:16px;padding-block:6px}
 .rv{display:flex;flex-direction:column;width:clamp(292px,30vw,380px);padding:22px 22px 20px;border-radius:20px;background:#fff;box-shadow:0 1px 0 var(--line),0 16px 30px -24px rgba(11,24,71,.5)}
 .rv blockquote{margin:12px 0 16px;font-size:16.5px;line-height:1.5}
@@ -367,6 +375,7 @@ form .btn{width:100%;margin-top:16px;min-height:64px;font-size:19px}
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#work">Our work</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#about">About Kevin</a><a href="#quote">Get a quote</a>
     </nav>
+    <a class="lang" href="es/" hreflang="es" lang="es" title="Ver en español"><span class="lg-l">Español</span><span class="lg-s">ES</span></a>
     <a class="hcall" href="tel:+19087311216" aria-label="Call (908) 731-1216"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>(908) 731-1216</span></a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
@@ -382,7 +391,7 @@ form .btn{width:100%;margin-top:16px;min-height:64px;font-size:19px}
   </div>
   <p class="real" aria-live="polite"><i aria-hidden="true"><b class="on"></b><b></b><b></b><b></b></i><span id="cap">Real project · Living room &amp; built-ins</span></p>
   <div class="wrap">
-    <p class="eyebrow">Plainfield, NJ · NJ, NY &amp; PA</p>
+    <p class="eyebrow">Kevin Bonilla · Plainfield, NJ</p>
     <h1>Make your <em class="rot" id="rot"><span>living room</span></em> look new.</h1>
     <p class="lede">Interior &amp; exterior painting, kitchen cabinets and epoxy floors. Careful prep, sharp lines and a clean house.</p>
     <div class="cta">
@@ -475,19 +484,19 @@ form .btn{width:100%;margin-top:16px;min-height:64px;font-size:19px}
     </div>
     <figure class="promise" style="margin:0">
       <span class="tape">The guarantee</span>
-      <q>Even throws in a guarantee! If something chips or doesn’t look great he’ll come fix it.</q>
+      <q lang="en">Even throws in a guarantee! If something chips or doesn’t look great he’ll come fix it.</q>
       <p>James S. · Exterior painting · Thumbtack</p>
     </figure>
   </div>
 </div>
   <div class="flow" data-v="30"><div>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>Kevin and crew were great. We hired him last year to do our home’s exterior. What a difference! Our house looks awesome! Great attention to details. Very reliable and on time. … We were so happy that we hired him again recently to do some interior rooms.</blockquote><footer><b aria-hidden="true">R</b><span>Robert R.<small>Google review</small></span></footer></article>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>The original color of our home was dark grey and it was fading. We were afraid to change the color but he assured us that it would look good … they did a fantastic job. … They are very detail oriented and very hard workers.</blockquote><footer><b aria-hidden="true">V</b><span>Vipul K.<small>Google review · Exterior</small></span></footer></article>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>We hired Kevin to paint our living room and he did a great job. He was easy to work with, showed up when he said he would, and really paid attention to the details.</blockquote><footer><b aria-hidden="true">S</b><span>Shawn S.<small>Thumbtack · Interior painting</small></span></footer></article>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>Kevin arrived on time, he worked very clean, and quiet, and he did an excellent job. We have used Kevin before and we highly recommend him.</blockquote><footer><b aria-hidden="true">G</b><span>Gary H.<small>Google review</small></span></footer></article>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>Kevin and his crew did awesome job in painting my home,garage and the cabinets. … The value and the quality of work is so good that i am getting lot of compliments for my home.</blockquote><footer><b aria-hidden="true">C</b><span>Chirag S.<small>Thumbtack · Interior &amp; cabinets</small></span></footer></article>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>Kevin did an excellent job painting the interior of my home. He was professional, courteous and was focused on the quality of his work even going the extra mile when needed.</blockquote><footer><b aria-hidden="true">E</b><span>Eddie F.<small>Thumbtack · Interior painting</small></span></footer></article>
-    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote>Kevin and his team made a terrific job. it was beyond my expectations. I recommend Kevin for any painting job.</blockquote><footer><b aria-hidden="true">A</b><span>Arianna P.<small>Thumbtack · Cabinet painting</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">Kevin and crew were great. We hired him last year to do our home’s exterior. What a difference! Our house looks awesome! Great attention to details. Very reliable and on time. … We were so happy that we hired him again recently to do some interior rooms.</blockquote><footer><b aria-hidden="true">R</b><span>Robert R.<small>Google review</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">The original color of our home was dark grey and it was fading. We were afraid to change the color but he assured us that it would look good … they did a fantastic job. … They are very detail oriented and very hard workers.</blockquote><footer><b aria-hidden="true">V</b><span>Vipul K.<small>Google review · Exterior</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">We hired Kevin to paint our living room and he did a great job. He was easy to work with, showed up when he said he would, and really paid attention to the details.</blockquote><footer><b aria-hidden="true">S</b><span>Shawn S.<small>Thumbtack · Interior painting</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">Kevin arrived on time, he worked very clean, and quiet, and he did an excellent job. We have used Kevin before and we highly recommend him.</blockquote><footer><b aria-hidden="true">G</b><span>Gary H.<small>Google review</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">Kevin and his crew did awesome job in painting my home,garage and the cabinets. … The value and the quality of work is so good that i am getting lot of compliments for my home.</blockquote><footer><b aria-hidden="true">C</b><span>Chirag S.<small>Thumbtack · Interior &amp; cabinets</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">Kevin did an excellent job painting the interior of my home. He was professional, courteous and was focused on the quality of his work even going the extra mile when needed.</blockquote><footer><b aria-hidden="true">E</b><span>Eddie F.<small>Thumbtack · Interior painting</small></span></footer></article>
+    <article class="rv"><span class="stars" aria-label="5 stars"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span><blockquote lang="en">Kevin and his team made a terrific job. it was beyond my expectations. I recommend Kevin for any painting job.</blockquote><footer><b aria-hidden="true">A</b><span>Arianna P.<small>Thumbtack · Cabinet painting</small></span></footer></article>
   </div></div>
   <div class="wrap more"><a class="txt" href="https://maps.google.com/?cid=4632394497604339206" target="_blank" rel="noopener">See Kevin on Google Maps</a></div>
 </section>
